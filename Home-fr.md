@@ -5,7 +5,7 @@ Si vous le souhaitez, vous pouvez tester AlternC directement [sur notre serveur 
 
 ### Installation
 
-Pour installer AlternC sur votre distribution Debian GNU/Linux, [lisez notre documentation](Install-fr).
+Pour installer AlternC sur votre distribution Debian GNU/Linux, [lisez notre documentation](https://aide.alternc.org/300/Installer).
 
 ### Le Livre
 
@@ -15,7 +15,7 @@ Chantal Bernard-Putz & Benjamin Sonntag ont écrit, [chez Framabook, en 2011, un
 
 ### Nous contacter
 
-Vous pouvez nous joindre sur IRC via le canal `#AlternC` sur `irc.libera.chat` ou directement en ligne [avec le client web](https://web.libera.chat/?nick=Visiteur?#alternc)
+Vous pouvez nous joindre sur IRC via le canal `#alternc` sur `irc.libera.chat` ou directement en ligne [avec le client web](https://web.libera.chat/?nick=Visiteur?#alternc)
 Si vous avez des questions, vous pouvez sans doute y trouver des réponses dans [notre FAQ](FAQ-fr)
 
 ### Développements
@@ -32,7 +32,7 @@ La traduction du logiciel [a lieu sur Weblate](https://hosted.weblate.org/projec
 
 Les dernières versions d'AlternC sont disponbiles sur https://debian.alternc.org/ :
 
-* 3.5rc3 compatible avec Buster, Bullseye et Bookworm
+* 3.5 compatible avec Buster, Bullseye et Bookworm
 * 3.3.11 compatible avec Strech et Buster
 
 Les versions sont validées et testée pour Buster et Bookworm
